@@ -681,6 +681,10 @@ namespace VR
                 {
                     return null;
                 }
+                else if (code == "not-applicable")
+                {
+                    return -2;
+                }
                 else
                 {
                     return -1;
@@ -694,6 +698,10 @@ namespace VR
                 if (code == "temp-unknown")
                 {
                     return null;
+                }
+                else if (code == "not-applicable")
+                {
+                    return -2;
                 }
                 else
                 {
@@ -1066,6 +1074,15 @@ namespace VR
         /// <returns></returns>
         private FhirDateTime UpdateFhirDateTime(int? year, int? month, int? day)
         {
+            
+            //if year and month are both -2 return null
+            if (year == -2 && month == -2)
+            {
+                 // If the year is not valid or is unknown, build an empty FhirDateTime and store all date data in the partial date time extensions.
+                FhirDateTime newEmptyDate = new FhirDateTime();
+                newEmptyDate = SetPartialDateExtensions(newEmptyDate, year, month, day);
+                return newEmptyDate;
+            }
             // If all the date elements are valid and known, build a complete FhirDateTime in the format yyyy-mm-dd.
             if (year != -1 && year != null && month != -1 && month != null && day != -1 && day != null)
             {
@@ -1119,6 +1136,9 @@ namespace VR
                     case null:
                         dateElement.GetExtension(VR.ExtensionURL.PartialDateTime).Extension.Add(BuildTempUnknownPartialDateTime(url));
                         break;
+                    case -2:
+                        dateElement.GetExtension(VR.ExtensionURL.PartialDateTime).Extension.Add(BuildNotApplicablePartialDateTime(url));
+                        break;
                     default:
                         dateElement.GetExtension(VR.ExtensionURL.PartialDateTime).SetExtension(url, new Integer(val));
                         break;
@@ -1140,7 +1160,13 @@ namespace VR
             ext.SetExtension(OtherExtensionURL.DataAbsentReason, new Code("unknown"));
             return ext;
         }
-
+         private static Extension BuildNotApplicablePartialDateTime(string partialDateURL)
+        {
+            Extension ext = new Extension(partialDateURL, null);
+            ext.SetExtension(OtherExtensionURL.DataAbsentReason, new Code("not-applicable"));
+            return ext;
+        }
+        
         /// <summary>Getter helper for anything that can have a regular FHIR date/time or a PartialDateTime extension, allowing a particular date
         /// field (year, month, or day) to be read from either the value or the extension</summary>
         protected int? GetDateFragmentOrPartialDate(Element value, string partURL)

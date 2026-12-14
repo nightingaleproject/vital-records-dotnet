@@ -110,6 +110,7 @@ namespace VR
             int? value = (int?)Record.GetType().GetProperty(fhirFieldName).GetValue(Record);
             if (value == null) return new String(' ', info.Length); // No value specified
             if (value == -1) return new String('9', info.Length); // Explicitly set to unknown
+            if (value == -2) return new String('8', info.Length); //Explicitly set to not-applicable
             string valueString = Convert.ToString(value);
             if (valueString.Length > info.Length)
             {
@@ -143,6 +144,10 @@ namespace VR
             {
                 Record.GetType().GetProperty(fhirFieldName).SetValue(Record, -1);
             }
+            else if (value == new string('8', info.Length))
+            {
+                Record.GetType().GetProperty(fhirFieldName).SetValue(Record, -2);  //to change to -2
+            }
             else
             {
                 Record.GetType().GetProperty(fhirFieldName).SetValue(Record, Convert.ToInt32(value));
@@ -154,7 +159,7 @@ namespace VR
         protected void NumericAllowingUnknownAndAbsence_Set(string ijeFieldName, string fhirFieldName, string value, string obsCodeToRemove)
         {
             IJEField info = FieldInfo(ijeFieldName);
-            if (value == new string('8', info.Length))
+            if (value == new string('8', info.Length) && obsCodeToRemove != "68499-3") // 68499-3 is the code for "Date of Last Live Birth" and should not be removed if the value is 8s
             {
                 Record.GetBundle().Entry.RemoveAll(e => e.Resource is Observation obs && obs.Code.Coding.Any(coding => coding.Code == obsCodeToRemove));
                 return;

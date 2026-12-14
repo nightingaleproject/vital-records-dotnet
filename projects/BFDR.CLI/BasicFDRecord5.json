@@ -1,0 +1,2342 @@
+{
+	"resourceType": "Bundle",
+	"id": "f84dc3b5-2641-47b2-acf2-a391b42e83c6",
+	"meta": {
+		"profile": [
+			"http://hl7.org/fhir/us/bfdr/StructureDefinition/Bundle-document-fetal-death-report"
+		]
+	},
+	"identifier": {
+		"extension": [
+			{
+				"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/CertificateNumber",
+				"valueString": "000002"
+			}
+		],
+		"system": "http://nchs.cdc.gov/bfdr_id",
+		"value": "2025ND000002"
+	},
+	"type": "document",
+	"timestamp": "2026-12-11T14:48:45.322658-05:00",
+	"entry": [
+		{
+			"fullUrl": "urn:uuid:fc358ccb-2cda-40c2-ae42-89db10f41306",
+			"resource": {
+				"resourceType": "Composition",
+				"id": "fc358ccb-2cda-40c2-ae42-89db10f41306",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Composition-jurisdiction-fetal-death-report"
+					]
+				},
+				"status": "final",
+				"type": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "92010-8",
+							"display": "Jurisdiction fetal death report Document"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+				},
+				"encounter": {
+					"reference": "urn:uuid:63945363-62e0-41ff-8c67-704d0fd59fbf"
+				},
+				"date": "2026-09-08",
+				"title": "Fetal Death Report",
+				"attester": [
+					{
+						"mode": "legal"
+					}
+				],
+				"event": [
+					{
+						"code": [
+							{
+								"coding": [
+									{
+										"system": "http://snomed.info/sct",
+										"code": "103693007",
+										"display": "Diagnostic procedure (procedure)"
+									}
+								]
+							}
+						]
+					}
+				],
+				"section": [
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "57073-9"
+								}
+							]
+						},
+						"focus": {
+							"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:c0d5cfe9-f7c4-47d6-88a5-99fe4498d624"
+							},
+							{
+								"reference": "urn:uuid:c6f1b87e-9892-45a5-a8af-591af72c35bb"
+							},
+							{
+								"reference": "urn:uuid:d2c2f108-1617-4a65-b6a4-d35a548c81cc"
+							},
+							{
+								"reference": "urn:uuid:9017ffe5-90eb-4c65-b8af-04c20ad6a932"
+							},
+							{
+								"reference": "urn:uuid:e40245fb-f4e8-4b69-af63-e3e29067818b"
+							},
+							{
+								"reference": "urn:uuid:250c1409-b10d-4523-9a12-06676e0687d0"
+							},
+							{
+								"reference": "urn:uuid:5e987246-e85b-4c77-afe0-bd47fd1ea985"
+							},
+							{
+								"reference": "urn:uuid:7b658e5f-6179-4fc9-8e4c-b67cbe76016f"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "55752-0"
+								}
+							]
+						},
+						"focus": {
+							"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:34778bd4-3a36-4457-96c2-ad898fb5425d"
+							},
+							{
+								"reference": "urn:uuid:34fbce79-fdb7-44da-9152-53c2cdd02602"
+							},
+							{
+								"reference": "urn:uuid:3a5747c2-ae84-4450-8c95-c95372d343af"
+							},
+							{
+								"reference": "urn:uuid:2e29b6d0-5d7c-4b77-9e71-8495c456a58e"
+							},
+							{
+								"reference": "urn:uuid:cf2c1da0-e4d5-4a75-b04e-f880b4cf1038"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "76400-1"
+								}
+							]
+						},
+						"emptyReason": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+									"code": "notasked"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "92014-0"
+								}
+							]
+						},
+						"focus": {
+							"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:b9bee93b-76b5-457a-a5f0-1ce7fc49ea4d"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "92013-2"
+								}
+							]
+						},
+						"focus": {
+							"reference": "urn:uuid:71e8cd09-0994-4ce6-a996-f28c2970b49b"
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:3aeae232-f729-4ea6-8353-1a6af95713cd"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "emergingIssues"
+								}
+							]
+						},
+						"emptyReason": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+									"code": "notasked"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "87303-4"
+								}
+							]
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:4184cd91-3441-4fa2-9d00-2e4c8a30ecd7"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "11638-4"
+								}
+							]
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:adf04bf4-40be-49af-8bdd-e9652dbd6c87"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "68496-9"
+								}
+							]
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:1255deca-0b78-4286-a4c9-4ef7b026b934"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "68499-3"
+								}
+							]
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:5b869b83-ccbf-496e-81df-f8135e477d08"
+							}
+						]
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://loinc.org",
+									"code": "11884-4"
+								}
+							]
+						},
+						"entry": [
+							{
+								"reference": "urn:uuid:868fecd2-fc6f-47b0-ac58-c565d23f42a9"
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea",
+			"resource": {
+				"resourceType": "Patient",
+				"id": "c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Patient-decedent-fetus"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+						"valueAddress": {
+							"state": "ND",
+							"_state": {
+								"extension": [
+									{
+										"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-jurisdiction-id-vr",
+										"valueString": "ND"
+									}
+								]
+							}
+						}
+					},
+					{
+						"url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex",
+						"valueCode": "M"
+					},
+					{
+						"extension": [
+							{
+								"url": "motherOrFather",
+								"valueCodeableConcept": {
+									"coding": [
+										{
+											"system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+											"code": "MTH"
+										}
+									],
+									"text": "mother"
+								}
+							},
+							{
+								"url": "reportedAge",
+								"valueQuantity": {
+									"value": 25,
+									"unit": "a",
+									"system": "http://unitsofmeasure.org",
+									"code": "a"
+								}
+							}
+						],
+						"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-reported-parent-age-at-delivery-vr"
+					},
+					{
+						"extension": [
+							{
+								"url": "motherOrFather",
+								"valueCodeableConcept": {
+									"coding": [
+										{
+											"system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+											"code": "FTH"
+										}
+									],
+									"text": "father"
+								}
+							},
+							{
+								"url": "reportedAge",
+								"valueQuantity": {
+									"value": -1,
+									"unit": "a",
+									"system": "http://unitsofmeasure.org",
+									"code": "a"
+								}
+							}
+						],
+						"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-reported-parent-age-at-delivery-vr"
+					}
+				],
+				"name": [
+					{
+						"use": "official",
+						"family": "HALLMAN",
+						"given": [
+							"AXEL"
+						]
+					}
+				],
+				"birthDate": "2025-01-01",
+				"_birthDate": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
+							"valueDateTime": "2025-01-01T21:22:00-05:00"
+						}
+					]
+				},
+				"deceasedBoolean": true,
+				"_deceasedBoolean": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-patient-fetal-death-vr",
+							"valueBoolean": true
+						}
+					]
+				},
+				"multipleBirthInteger": 1,
+				"_multipleBirthInteger": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/StructureDefinition/patient-multipleBirthTotal",
+							"valuePositiveInt": 2
+						},
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0off",
+										"display": "Off"
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b",
+			"resource": {
+				"resourceType": "Patient",
+				"id": "1a379571-cd38-4166-bedb-8a0a2e41b05b",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Patient-mother-vr"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+						"valueAddress": {
+							"state": "AZ",
+							"_state": {
+								"extension": [
+									{
+										"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-jurisdiction-id-vr",
+										"valueString": "AZ"
+									}
+								]
+							},
+							"country": "US"
+						}
+					}
+				],
+				"identifier": [
+					{
+						"type": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+									"code": "SS",
+									"display": "Social Security Number"
+								}
+							]
+						},
+						"value": "999999999"
+					}
+				],
+				"name": [
+					{
+						"use": "official",
+						"family": "HALLMAN",
+						"given": [
+							"CAROLINE",
+							"JUNE"
+						]
+					},
+					{
+						"use": "maiden",
+						"given": [
+							"CAROLINE",
+							"JUNE"
+						],
+						"suffix": [
+							"HALLMAN"
+						]
+					}
+				],
+				"_birthDate": {
+					"extension": [
+						{
+							"extension": [
+								{
+									"url": "year",
+									"valueUnsignedInt": 1992
+								},
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "unknown"
+										}
+									],
+									"url": "month"
+								},
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "unknown"
+										}
+									],
+									"url": "day"
+								}
+							],
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-partial-date-vr"
+						}
+					]
+				},
+				"address": [
+					{
+						"extension": [
+							{
+								"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-within-city-limits-indicator-vr",
+								"valueCoding": {
+									"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+									"code": "UNK",
+									"display": "unknown"
+								}
+							}
+						],
+						"use": "home",
+						"line": [
+							"CALLE DEA LA BRISA 42"
+						],
+						"_city": {
+							"extension": [
+								{
+									"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/CityCode",
+									"valuePositiveInt": 0
+								}
+							]
+						},
+						"_district": {
+							"extension": [
+								{
+									"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/DistrictCode",
+									"valuePositiveInt": 9
+								}
+							]
+						},
+						"state": "ZZ",
+						"_state": {
+							"extension": [
+								{
+									"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-jurisdiction-id-vr",
+									"valueString": "ZZ"
+								}
+							]
+						},
+						"postalCode": "46022",
+						"country": "ZZ"
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:71e8cd09-0994-4ce6-a996-f28c2970b49b",
+			"resource": {
+				"resourceType": "RelatedPerson",
+				"id": "71e8cd09-0994-4ce6-a996-f28c2970b49b",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/RelatedPerson-father-natural-vr"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-relatedperson-birthplace-vr",
+						"valueAddress": {
+							"state": "ZZ",
+							"_state": {
+								"extension": [
+									{
+										"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-jurisdiction-id-vr",
+										"valueString": "ZZ"
+									}
+								]
+							},
+							"country": "ZZ"
+						}
+					}
+				],
+				"relationship": [
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+								"code": "NFTH"
+							}
+						]
+					}
+				],
+				"_birthDate": {
+					"extension": [
+						{
+							"extension": [
+								{
+									"url": "year",
+									"valueUnsignedInt": 2005
+								},
+								{
+									"url": "month",
+									"valueUnsignedInt": 9
+								},
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "unknown"
+										}
+									],
+									"url": "day"
+								}
+							],
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-partial-date-vr"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:3cebd94c-3f6b-4822-ad0e-11488d6ea43b",
+			"resource": {
+				"resourceType": "Practitioner",
+				"id": "3cebd94c-3f6b-4822-ad0e-11488d6ea43b",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Practitioner-birth-certifier"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/us/bfdr/StructureDefinition/Extension-role",
+						"valueCode": "certifier"
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:a9549ed2-3378-42a3-b5d8-1c10648f1723",
+			"resource": {
+				"resourceType": "Practitioner",
+				"id": "a9549ed2-3378-42a3-b5d8-1c10648f1723",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Practitioner-birth-attendant"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/us/bfdr/StructureDefinition/Extension-role",
+						"valueCode": "attendant"
+					}
+				],
+				"name": [
+					{
+						"use": "official",
+						"text": "CNM"
+					}
+				],
+				"qualification": [
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://snomed.info/sct",
+									"code": "445521000124102",
+									"display": "Advanced Practice Midwife"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:63945363-62e0-41ff-8c67-704d0fd59fbf",
+			"resource": {
+				"resourceType": "Encounter",
+				"id": "63945363-62e0-41ff-8c67-704d0fd59fbf",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Encounter-maternity"
+					]
+				},
+				"extension": [
+					{
+						"url": "http://hl7.org/fhir/us/bfdr/StructureDefinition/Extension-role",
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+									"code": "MTH"
+								}
+							]
+						}
+					}
+				],
+				"participant": [
+					{
+						"type": [
+							{
+								"coding": [
+									{
+										"system": "http://loinc.org",
+										"code": "87287-9"
+									}
+								]
+							}
+						],
+						"individual": {
+							"reference": "urn:uuid:3cebd94c-3f6b-4822-ad0e-11488d6ea43b"
+						}
+					}
+				],
+				"location": [
+					{
+						"physicalType": {
+							"coding": [
+								{
+									"system": "http://snomed.info/sct",
+									"code": "22232009",
+									"display": "Hospital"
+								}
+							]
+						}
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:06142a5f-d957-4711-b0ac-43b2f891325d",
+			"resource": {
+				"resourceType": "Coverage",
+				"id": "06142a5f-d957-4711-b0ac-43b2f891325d",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Coverage-principal-payer-delivery"
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:5080e217-1e53-4d06-9aa5-050a4aea9959",
+			"resource": {
+				"resourceType": "Location",
+				"id": "5080e217-1e53-4d06-9aa5-050a4aea9959",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Location-bfdr"
+					]
+				},
+				"name": "Sanford Health - Bismarck",
+				"type": [
+					{
+						"coding": [
+							{
+								"system": "http://hl7.org/fhir/us/bfdr/CodeSystem/CodeSystem-local-bfdr-codes",
+								"code": "loc_birth"
+							}
+						]
+					}
+				],
+				"address": {
+					"line": [
+						"300 N. 7th St."
+					],
+					"city": "Bismarck",
+					"district": "Burleigh",
+					"_district": {
+						"extension": [
+							{
+								"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/DistrictCode",
+								"valuePositiveInt": 15
+							}
+						]
+					},
+					"state": "ND",
+					"_state": {
+						"extension": [
+							{
+								"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-jurisdiction-id-vr",
+								"valueString": "ND"
+							}
+						]
+					},
+					"postalCode": "58501",
+					"country": "US"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:b9bee93b-76b5-457a-a5f0-1ce7fc49ea4d",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "b9bee93b-76b5-457a-a5f0-1ce7fc49ea4d",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Observation-education-level-vr"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "57712-2",
+							"display": "Highest level of education Mother"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+				},
+				"valueCodeableConcept": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0",
+										"display": "Edit Passed"
+									}
+								]
+							}
+						}
+					],
+					"coding": [
+						{
+							"system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel",
+							"code": "HS",
+							"display": "High School or secondary school degree complete"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:300ab36d-ddee-4169-a4b3-35ce9080618f",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "300ab36d-ddee-4169-a4b3-35ce9080618f",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/input-race-and-ethnicity-vr"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-local-observation-codes-vr",
+							"code": "inputraceandethnicityMother",
+							"display": "Input Race and Ethnicity Person"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+				},
+				"component": [
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicMexican",
+									"display": "Hispanic Mexican"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+									"code": "N",
+									"display": "No"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicPuertoRican",
+									"display": "Hispanic Puerto Rican"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+									"code": "N",
+									"display": "No"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicCuban",
+									"display": "Hispanic Cuban"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+									"code": "N",
+									"display": "No"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicOther",
+									"display": "Hispanic Other"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+									"code": "Y",
+									"display": "Yes"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicLiteral",
+									"display": "Hispanic Literal"
+								}
+							]
+						},
+						"valueString": "DOMINICAN"
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "White",
+									"display": "White"
+								}
+							]
+						},
+						"valueBoolean": true
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "BlackOrAfricanAmerican",
+									"display": "Black Or African American"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "AmericanIndianOrAlaskanNative",
+									"display": "American Indian Or Alaskan Native"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "AsianIndian",
+									"display": "Asian Indian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Chinese",
+									"display": "Chinese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Filipino",
+									"display": "Filipino"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Japanese",
+									"display": "Japanese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Korean",
+									"display": "Korean"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Vietnamese",
+									"display": "Vietnamese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherAsian",
+									"display": "Other Asian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "NativeHawaiian",
+									"display": "Native Hawaiian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "GuamanianOrChamorro",
+									"display": "Guamanian Or Chamorro"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Samoan",
+									"display": "Samoan"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherPacificIslander",
+									"display": "Other Pacific Islander"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherRace",
+									"display": "Other Race"
+								}
+							]
+						},
+						"valueBoolean": false
+					}
+				]
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:c0d5cfe9-f7c4-47d6-88a5-99fe4498d624",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "c0d5cfe9-f7c4-47d6-88a5-99fe4498d624",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-date-of-first-prenatal-care-visit"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "69044-6",
+							"display": "Mother Prenatal"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+					}
+				],
+				"valueDateTime": "2024-11-02"
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:c6f1b87e-9892-45a5-a8af-591af72c35bb",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "c6f1b87e-9892-45a5-a8af-591af72c35bb",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-mother-height"
+					]
+				},
+				"status": "final",
+				"category": [
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/observation-category",
+								"code": "vital-signs"
+							}
+						]
+					},
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/observation-category",
+								"code": "vital-signs"
+							}
+						]
+					}
+				],
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "8302-2",
+							"display": "Mother height"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueQuantity": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0",
+										"display": "Edit Passed"
+									}
+								]
+							}
+						}
+					],
+					"value": 62,
+					"unit": "in_i",
+					"code": "in_i"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:d2c2f108-1617-4a65-b6a4-d35a548c81cc",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "d2c2f108-1617-4a65-b6a4-d35a548c81cc",
+				"category": [
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/observation-category",
+								"code": "vital-signs"
+							}
+						]
+					}
+				],
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "56077-1"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueQuantity": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0",
+										"display": "Edit Passed"
+									}
+								]
+							}
+						}
+					],
+					"value": 143,
+					"unit": "lb_av",
+					"code": "lb_av"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:4184cd91-3441-4fa2-9d00-2e4c8a30ecd7",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "4184cd91-3441-4fa2-9d00-2e4c8a30ecd7",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-mother-received-wic-food"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "87303-4",
+							"display": "Mother received WIC food"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://terminology.hl7.org/CodeSystem/v2-0136",
+							"code": "N",
+							"display": "No"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:adf04bf4-40be-49af-8bdd-e9652dbd6c87",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "adf04bf4-40be-49af-8bdd-e9652dbd6c87",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-number-births-now-living"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "11638-4",
+							"display": "Number of births now living"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:1255deca-0b78-4286-a4c9-4ef7b026b934",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "1255deca-0b78-4286-a4c9-4ef7b026b934",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-number-births-now-dead"
+					]
+				},
+				"status": "final",
+				"category": [
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/observation-category",
+								"code": "vital-signs"
+							}
+						]
+					}
+				],
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "68496-9",
+							"display": "http://loinc.org"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:5b869b83-ccbf-496e-81df-f8135e477d08",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "5b869b83-ccbf-496e-81df-f8135e477d08",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-date-of-last-live-birth"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "68499-3",
+							"display": "Date of last live birth"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"_valueDateTime": {
+					"extension": [
+						{
+							"extension": [
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "temp-unknown"
+										}
+									],
+									"url": "day"
+								},
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "not-applicable"
+										}
+									],
+									"url": "month"
+								},
+								{
+									"extension": [
+										{
+											"url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+											"valueCode": "not-applicable"
+										}
+									],
+									"url": "year"
+								}
+							],
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Extension-partial-date-time-vr"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:9017ffe5-90eb-4c65-b8af-04c20ad6a932",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "9017ffe5-90eb-4c65-b8af-04c20ad6a932",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "64794-1"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+					}
+				],
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:e40245fb-f4e8-4b69-af63-e3e29067818b",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "e40245fb-f4e8-4b69-af63-e3e29067818b",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "87298-6"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+					}
+				],
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:250c1409-b10d-4523-9a12-06676e0687d0",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "250c1409-b10d-4523-9a12-06676e0687d0",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "87299-4"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+					}
+				],
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:5e987246-e85b-4c77-afe0-bd47fd1ea985",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "5e987246-e85b-4c77-afe0-bd47fd1ea985",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "64795-8"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+					}
+				],
+				"valueInteger": 0
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:7b658e5f-6179-4fc9-8e4c-b67cbe76016f",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "7b658e5f-6179-4fc9-8e4c-b67cbe76016f",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-last-menstrual-period"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "8665-2",
+							"display": "Mother Prenatal"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueDateTime": "2024-05-30"
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:34778bd4-3a36-4457-96c2-ad898fb5425d",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "34778bd4-3a36-4457-96c2-ad898fb5425d",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-number-previous-cesareans"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "68497-7",
+							"display": "Number of Previous Cesareans"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueInteger": 0,
+				"_valueInteger": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0",
+										"display": "Edit Passed"
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:34fbce79-fdb7-44da-9152-53c2cdd02602",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "34fbce79-fdb7-44da-9152-53c2cdd02602",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-fetal-presentation"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73761-9",
+							"display": "Fetal Presentation"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "70028003",
+							"display": "Vertex presentation (finding)"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:3a5747c2-ae84-4450-8c95-c95372d343af",
+			"resource": {
+				"resourceType": "Procedure",
+				"id": "3a5747c2-ae84-4450-8c95-c95372d343af",
+				"category": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73762-7"
+						}
+					]
+				},
+				"code": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "61586001",
+							"display": "Delivery by vacuum extraction (procedure)"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:2e29b6d0-5d7c-4b77-9e71-8495c456a58e",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "2e29b6d0-5d7c-4b77-9e71-8495c456a58e",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73781-7"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "260413007"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:c27dbd60-9272-46fa-9693-ee1ae99f3a22",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "c27dbd60-9272-46fa-9693-ee1ae99f3a22",
+				"category": [
+					{
+						"coding": [
+							{
+								"system": "http://terminology.hl7.org/CodeSystem/observation-category",
+								"code": "vital-signs"
+							}
+						]
+					}
+				],
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "8339-4"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+				},
+				"valueQuantity": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0off",
+										"display": "Off"
+									}
+								]
+							}
+						}
+					],
+					"value": 570,
+					"unit": "g",
+					"code": "g"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:868fecd2-fc6f-47b0-ac58-c565d23f42a9",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "868fecd2-fc6f-47b0-ac58-c565d23f42a9",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-gestational-age-at-delivery"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "11884-4",
+							"display": "Gestational age at delivery"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueQuantity": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0off",
+										"display": "Off"
+									}
+								]
+							}
+						}
+					],
+					"value": 23,
+					"system": "http://unitsofmeasure.org",
+					"code": "wk"
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:28ac6d29-ee82-4d00-a61e-6fdaabd38a35",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "28ac6d29-ee82-4d00-a61e-6fdaabd38a35",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-fetal-death-time-point"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "73811-2",
+							"display": "Estimated Time Fetal Death"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "434681000124104",
+							"display": "Antepartum fetal death with cessation of labor"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:38790e63-1162-4ee2-acac-ea62cf4eec68",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "38790e63-1162-4ee2-acac-ea62cf4eec68",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-autopsy-performed-indicator"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "85699-7",
+							"display": "Autopsy Performed Indicator"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "262008008",
+							"display": "Not Performed"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:57c7011a-99e9-41b0-825c-07f821ca4cb4",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "57c7011a-99e9-41b0-825c-07f821ca4cb4",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-histological-placental-exam-performed"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73767-6",
+							"display": "Histological Placental Exam Performed"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "397943006",
+							"display": "Planned"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:7836d030-20c8-4e05-8eb1-b0a478088423",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "7836d030-20c8-4e05-8eb1-b0a478088423",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-autopsy-histological-exam-results-used"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "74498-7",
+							"display": "Were autopsy or histological placental examinations results used in determining the cause of fetal death?"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+							"code": "NA",
+							"display": "not applicable"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:7723ae5c-ae46-46c3-982a-7c574808f901",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "7723ae5c-ae46-46c3-982a-7c574808f901",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/bfdr/StructureDefinition/Observation-number-fetal-deaths-this-delivery"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73772-6",
+							"display": "Number Of Fetal Deaths This Delivery"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"focus": [
+					{
+						"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+					}
+				],
+				"valueInteger": 1
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:cf2c1da0-e4d5-4a75-b04e-f880b4cf1038",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "cf2c1da0-e4d5-4a75-b04e-f880b4cf1038",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "73775-9"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"coding": [
+						{
+							"system": "http://snomed.info/sct",
+							"code": "260413007"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:3aeae232-f729-4ea6-8353-1a6af95713cd",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "3aeae232-f729-4ea6-8353-1a6af95713cd",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/Observation-education-level-vr"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://loinc.org",
+							"code": "87300-0",
+							"display": "Highest level of education Father"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:1a379571-cd38-4166-bedb-8a0a2e41b05b"
+				},
+				"valueCodeableConcept": {
+					"extension": [
+						{
+							"url": "http://hl7.org/fhir/us/vr-common-library/StructureDefinition/BypassEditFlag",
+							"valueCodeableConcept": {
+								"coding": [
+									{
+										"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-vr-edit-flags",
+										"code": "0",
+										"display": "Edit Passed"
+									}
+								]
+							}
+						}
+					],
+					"coding": [
+						{
+							"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+							"code": "UNK",
+							"display": "unknown"
+						}
+					]
+				}
+			}
+		},
+		{
+			"fullUrl": "urn:uuid:961d3750-60c7-444e-b43e-ae5e88a250a4",
+			"resource": {
+				"resourceType": "Observation",
+				"id": "961d3750-60c7-444e-b43e-ae5e88a250a4",
+				"meta": {
+					"profile": [
+						"http://hl7.org/fhir/us/vr-common-library/StructureDefinition/input-race-and-ethnicity-vr"
+					]
+				},
+				"status": "final",
+				"code": {
+					"coding": [
+						{
+							"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/CodeSystem-local-observation-codes-vr",
+							"code": "inputraceandethnicityFather",
+							"display": "Input Race and Ethnicity Person"
+						}
+					]
+				},
+				"subject": {
+					"reference": "urn:uuid:c0de2ed8-9997-4e1b-ae2c-aa61e0ae60ea"
+				},
+				"component": [
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicMexican",
+									"display": "Hispanic Mexican"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+									"code": "UNK",
+									"display": "unknown"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicPuertoRican",
+									"display": "Hispanic Puerto Rican"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+									"code": "UNK",
+									"display": "unknown"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicCuban",
+									"display": "Hispanic Cuban"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+									"code": "UNK",
+									"display": "unknown"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "HispanicOther",
+									"display": "Hispanic Other"
+								}
+							]
+						},
+						"valueCodeableConcept": {
+							"coding": [
+								{
+									"system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
+									"code": "UNK",
+									"display": "unknown"
+								}
+							]
+						}
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "White",
+									"display": "White"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "BlackOrAfricanAmerican",
+									"display": "Black Or African American"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "AmericanIndianOrAlaskanNative",
+									"display": "American Indian Or Alaskan Native"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "AsianIndian",
+									"display": "Asian Indian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Chinese",
+									"display": "Chinese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Filipino",
+									"display": "Filipino"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Japanese",
+									"display": "Japanese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Korean",
+									"display": "Korean"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Vietnamese",
+									"display": "Vietnamese"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherAsian",
+									"display": "Other Asian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "NativeHawaiian",
+									"display": "Native Hawaiian"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "GuamanianOrChamorro",
+									"display": "Guamanian Or Chamorro"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "Samoan",
+									"display": "Samoan"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherPacificIslander",
+									"display": "Other Pacific Islander"
+								}
+							]
+						},
+						"valueBoolean": false
+					},
+					{
+						"code": {
+							"coding": [
+								{
+									"system": "http://hl7.org/fhir/us/vr-common-library/CodeSystem/codesystem-vr-component",
+									"code": "OtherRace",
+									"display": "Other Race"
+								}
+							]
+						},
+						"valueBoolean": false
+					}
+				]
+			}
+		}
+	]
+}

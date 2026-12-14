@@ -5694,7 +5694,7 @@ namespace BFDR
                 if (obs.Value as Hl7.Fhir.Model.FhirDateTime == null)
                 {
                     obs.Value = new FhirDateTime();
-                    obs.Extension.Add(NewBlankPartialDateTimeExtension(false));
+                    //obs.Extension.Add(NewBlankPartialDateTimeExtension(false));  --This prevent duplicate insertion of the blank extension
                 }
                 FhirDateTime newDate = UpdateFhirDateTimeDateElement(obs.Value as FhirDateTime, value, VR.ExtensionURL.PartialDateDayVR);
                 if (newDate != null)
@@ -5733,7 +5733,7 @@ namespace BFDR
                 if (obs.Value as Hl7.Fhir.Model.FhirDateTime == null)
                 {
                     obs.Value = new FhirDateTime();
-                    obs.Extension.Add(NewBlankPartialDateTimeExtension(false));
+                    //obs.Extension.Add(NewBlankPartialDateTimeExtension(false));
                 }
                 FhirDateTime newDate = UpdateFhirDateTimeDateElement(obs.Value as FhirDateTime, value, VR.ExtensionURL.PartialDateMonthVR);
                 if (newDate != null)
@@ -5772,7 +5772,7 @@ namespace BFDR
                 if (obs.Value as Hl7.Fhir.Model.FhirDateTime == null)
                 {
                     obs.Value = new FhirDateTime();
-                    obs.Extension.Add(NewBlankPartialDateTimeExtension(false));
+                    //obs.Extension.Add(NewBlankPartialDateTimeExtension(false));
                 }
                 FhirDateTime newDate = UpdateFhirDateTimeDateElement(obs.Value as FhirDateTime, value, VR.ExtensionURL.PartialDateYearVR);
                 if (newDate != null)
