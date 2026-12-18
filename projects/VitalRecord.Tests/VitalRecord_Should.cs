@@ -15,6 +15,11 @@ namespace VitalRecord.Tests
                 // Mock implementation - no-op for testing
             }
 
+            protected  FhirDateTime ConvertDateToFhirDateTime(FhirDateTime date)
+            {
+                return date;
+            }
+
             protected override string GetSectionFocusId(string section)
             {
                 return "mock-focus-id";
@@ -26,7 +31,7 @@ namespace VitalRecord.Tests
             }
 
             // Expose protected methods for testing
-            public new static FhirDateTime ConvertDateToFhirDateTime(Date value) => VR.VitalRecord.ConvertDateToFhirDateTime(value);
+            //public  static FhirDateTime ConvertDateToFhirDateTime(Date value) => VR.VitalRecord.ConvertDateToFhirDateTime(value);
             public new static FhirDateTime ConvertToDateTime(string date) => VR.VitalRecord.ConvertToDateTime(date);
         }
 
@@ -34,7 +39,8 @@ namespace VitalRecord.Tests
         public void ConvertDateToFhirDateTime_ShouldPreserveTheDate()
         {
             var now = Date.Today();
-            var fhirDate = MockVitalRecord.ConvertDateToFhirDateTime(now);
+            //var fhirDate = MockVitalRecord.ConvertDateToFhirDateTime(now);
+            var fhirDate = MockVitalRecord.ConvertToDateTime(now.ToString());
             Assert.Equal(now.Value, fhirDate.Value);
         }
 

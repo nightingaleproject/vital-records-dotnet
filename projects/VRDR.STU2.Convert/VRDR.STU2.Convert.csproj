@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -10,8 +10,8 @@
   <ItemGroup>
     <Compile Include="../VRDR.CLI/Program_convert.cs" Link="Lib/Program_convert.cs" />
     <Compile Include="../VRDR.CLI/Program_urimaps.cs" Link="Lib/Program_urimaps.cs" />
-    <PackageReference Include="Hl7.Fhir.R4" Version="4.3.0" />
-    <PackageReference Include="JsonDiffPatch.Net" Version="2.4.0" />
-    <PackageReference Include="VRDR" Version="4.4.3" />
+    <PackageReference Include="Hl7.Fhir.R4" Version="6.10.0" />
+    <PackageReference Include="JsonDiffPatch.Net" Version="2.5.0" />
+    <PackageReference Include="VRDR" Version="4.4.6" />
   </ItemGroup>
 </Project>
